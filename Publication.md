@@ -23,7 +23,7 @@ layout: page
 
 * Lu, H., Fang, L., Zeng, O., Zhong, W., Yuan, G.-C., Ma, P. (2026). [Optimal Gene Panel Selection for Targeted Spatial Transcriptomics Experiments](https://www.biorxiv.org/content/10.1101/2025.10.08.681071v1.full), *Nucleic Acids Research*, in press.
 
-* Cai, J., Chen, Y., Fang, L., Zhong, W., Yuan, G.-C., Ma, P. (2026). [SpaDiff: Denoising for Sequence-based Spatial Transcriptomics via Diffusion Process](https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00231-6), *Cell Reports Methods*, in press.
+* Cai, J., Chen, Y., Fang, L., Liu, X., Zhong, W., Yuan, G.-C., Ma, P. (2026). [SpaDiff: Denoising for Sequence-based Spatial Transcriptomics via Diffusion Process](https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00231-6), *Cell Reports Methods*, in press.
 
 - Lu, H., Fang, L., Zhong, W., Ma, P. (2026). [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://openreview.net/pdf?id=psCz7NClif), *The First Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration.*
 
