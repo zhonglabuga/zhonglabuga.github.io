@@ -4,7 +4,7 @@ mathjax: true
 layout: page
 ---
 
-## 2027
+# 2027
 
 - Du, C., Xue, D., Yang, B., Ma, P., Zhong, W., Meng, C. (2026). Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport, _AAAI 2027 Conference Submission_.
 
