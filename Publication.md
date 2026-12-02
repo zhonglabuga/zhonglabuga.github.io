@@ -4,6 +4,11 @@ mathjax: true
 layout: page
 ---
 
+## 2027
+
+- Du, C., Xue, D., Yang, B., Ma, P., Zhong, W., Meng, C. (2026). Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport, _AAAI 2027 Conference Submission_.
+
+- Du, C., Yu, M., Zhong, W., Ma, P., Meng, C. (2026). SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection, _AAAI 2027 Conference Submission_.
 
 # 2026
 
