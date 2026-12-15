@@ -8,7 +8,7 @@ layout: page
 
 - Cheng, H., Wu, S., Lu, H., Ma, T., Yu, J., Ma, P., Zhong, W. (2026). Graphon-Denoised Operator Shrinkage for Robust Node Classification, _Data Analytics and Topology_.
 
-- Zhang, Y., Lu, H., Yang, Y., Cui, J., Liu, X., Ma, P., Zhong, W., Zhao, Y. (2027). Beyond Reconstruction Loss: Cross-Window Consensus Selection for Neural SERS Analyte-Spectrum Recovery, _Analytical Chemistry_, accepted.
+- Zhang, Y., Lu, H., Yang, Y., Cui, J., Liu, X., Ma, P., Zhong, W., Zhao, Y. (2027). [Beyond Reconstruction Loss: Cross-Window Consensus Selection for Neural SERS Analyte-Spectrum Recovery]( https://doi.org/10.1021/acs.analchem.6c06728), _Analytical Chemistry_, accepted.
 
 - Du, C., Xue, D., Yang, B., Ma, P., Zhong, W., Meng, C. (2027). Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport, _The 41st AAAI Conference on Artificial Intelligence (AAAI-27)_, accepted.
 
